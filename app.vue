@@ -26,7 +26,6 @@ if (m < 0 || (m === 0 && today.getDate() < birthDate.getDate())) {
           <span>
             <a class="underline" href="mailto:martinwiu@proton.me">Email</a>,
             <a href="https://www.github.com/wiu753" class="underline">GitHub</a> and
-            <a href="https://www.linkedin.com/in/martinwiu" class="underline">LinkedIn</a>
           </span>
         </p>
       </main>
